@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Daftar Hewan · Rumah Singgah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Temukan sahabatmu</h1>
+      <div class="filters">
+        <input
+          id="q"
+          type="search"
+          placeholder="Cari nama hewan"
+          aria-label="Cari nama"
+        /><select id="jenis" aria-label="Jenis">
+          <option value="">Semua jenis</option>
+          <option>Kucing</option>
+          <option>Anjing</option>
+          <option>Kelinci</option>
+        </select>
+        <div id="usia" role="group" aria-label="Usia">
+          <button class="chip on" data-v="">Semua usia</button>
+          <button class="chip" data-v="Anak">Anak</button>
+          <button class="chip" data-v="Dewasa">Dewasa</button>
+          <button class="chip" data-v="Senior">Senior</button>
+        </div>
+      </div>
+      <p id="count" class="muted" aria-live="polite"></p>
+      <div class="grid" id="list"></div>
+      <div id="empty" class="empty" hidden>
+        <p>Belum ada hewan yang cocok.</p>
+        <button class="btn ghost" id="reset">Hapus semua filter</button>
+      </div>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

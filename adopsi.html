@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Form Adopsi · Rumah Singgah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="wrap narrow">
+      <h1>Ajukan adopsi</h1>
+      <ol class="prog" id="prog">
+        <li class="on">Data diri</li>
+        <li>Rumahmu</li>
+        <li>Alasan</li>
+      </ol>
+      <form id="form" novalidate>
+        <fieldset class="step on">
+          <label
+            >Nama lengkap<input
+              name="nama"
+              required
+              minlength="3"
+              autocomplete="name" /></label
+          ><label
+            >Email<input
+              name="email"
+              type="email"
+              required
+              autocomplete="email" /></label
+          ><label
+            >Nomor WhatsApp<input
+              name="hp"
+              type="tel"
+              required
+              pattern="[0-9+ ]{9,15}"
+              title="9–15 digit angka"
+          /></label>
+        </fieldset>
+        <fieldset class="step">
+          <label
+            >Hewan yang ingin diadopsi<select
+              name="hewan"
+              id="selh"
+              required
+            ></select></label
+          ><label
+            >Tipe tempat tinggal<select name="rumah" required>
+              <option value="">Pilih</option>
+              <option>Rumah dengan halaman</option>
+              <option>Rumah tanpa halaman</option>
+              <option>Apartemen</option>
+              <option>Kos (diizinkan memelihara)</option>
+            </select></label
+          ><label class="chk"
+            ><input type="checkbox" name="anak" /> Ada anak kecil di
+            rumah</label
+          >
+        </fieldset>
+        <fieldset class="step">
+          <label
+            >Kenapa kamu ingin mengadopsi?<textarea
+              name="alasan"
+              rows="5"
+              required
+              minlength="20"
+              placeholder="Minimal 20 karakter"
+            ></textarea></label
+          ><label class="chk"
+            ><input type="checkbox" name="setuju" required /> Saya berjanji
+            merawat hewan ini seumur hidupnya</label
+          >
+        </fieldset>
+        <p class="err" id="err" role="alert"></p>
+        <div class="row">
+          <button type="button" class="btn ghost" id="prev" hidden>
+            Kembali</button
+          ><button type="button" class="btn" id="next">Lanjut</button>
+        </div>
+      </form>
+      <section id="done" class="done" hidden></section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

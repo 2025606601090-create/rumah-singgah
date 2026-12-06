@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tentang TITLE Kontak · Rumah Singgah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="wrap narrow">
+      <h1>Tentang Rumah Singgah</h1>
+      <p class="lead">
+        Kami shelter kecil yang merawat hewan terlantar sampai mereka bertemu
+        keluarga yang tepat. Semua hewan sudah diperiksa dokter hewan sebelum
+        diadopsi.
+      </p>
+      <h2>Kirim pesan</h2>
+      <form id="kontak" novalidate>
+        <label>Nama<input required /></label
+        ><label>Email<input type="email" required /></label
+        ><label>Pesan<textarea rows="4" required></textarea></label>
+        <p class="err" id="kerr" role="alert"></p>
+        <button class="btn">Kirim pesan</button>
+      </form>
+      <p id="kok" class="ok" hidden>
+        Pesanmu terkirim. Kami membalas dalam 1–2 hari kerja.
+      </p>
+      <address>
+        Jl. Sendang agung, Sendang agung<br />halo@rumahsinggah.<br />0812-0000-0000
+      </address>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

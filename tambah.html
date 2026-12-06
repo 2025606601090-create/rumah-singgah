@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tambah · Rumah Singgah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="wrap narrow">
+      <h1>Tambah hewan baru</h1>
+      <form id="tambah" novalidate>
+        <label>Nama<input name="nama" required /></label>
+        <label
+          >Jenis
+          <select name="jenisPilih" id="jenisPilih" required></select>
+        </label>
+        <label id="jenisBaruWrap" hidden
+          >Nama jenis baru
+          <input id="jenisBaru" placeholder="Contoh: Hamster" />
+        </label>
+        <label
+          >Kategori usia
+          <select name="usia" required>
+            <option value="">Pilih</option>
+            <option>Anak</option>
+            <option>Dewasa</option>
+            <option>Senior</option>
+          </select></label
+        >
+        <label>Umur (contoh: 6 bulan)<input name="umur" required /></label>
+        <label
+          >Ikon sementara
+          <select name="emoji">
+            <option>🐱</option>
+            <option>🐶</option>
+            <option>🐰</option>
+            <option>🐹</option>
+            <option>🐦</option>
+            <option>🐢</option>
+            <option>🐠</option>
+          </select></label
+        >
+        <label
+          >Label, pisahkan dengan koma (opsional)<input
+            name="tags"
+            placeholder="Steril, Ramah anak"
+        /></label>
+        <label
+          >Kepribadian<textarea name="sifat" rows="2" required></textarea>
+        </label>
+        <label
+          >Cerita singkat<textarea name="cerita" rows="3" required></textarea>
+        </label>
+        <label
+          >Foto hewan (opsional)
+          <input type="file" id="foto" accept="image/*" />
+        </label>
+        <p class="err" id="terr" role="alert"></p>
+        <button class="btn">Simpan hewan</button>
+      </form>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
